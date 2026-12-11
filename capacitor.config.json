@@ -1,0 +1,6 @@
+{
+  "appId": "ru.uchet.markirovka",
+  "appName": "Учет Маркировки",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
